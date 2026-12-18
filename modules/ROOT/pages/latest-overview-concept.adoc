@@ -53,6 +53,9 @@ For details, see xref:create-instance-task-agent-tool.adoc[].
 * *Automated Policies* 
 +
 Policy automation enables security architects and administrators to secure and govern every API running in an environment.
+Use *Rule of application* to apply an automated policy to all endpoint types or only to the endpoint types that you select.
+See xref:gateway::policies-automated-applying.adoc[].
+
 * *Client Applications*
 +
 _Applications_ are external services that consume APIs. For details about applications and their related contracts, see xref:view-api-contracts.adoc[].
